@@ -81,6 +81,10 @@ descr = "Explore the contents of each layer in a container image."
 uri = "github.com/dprint/dprint"
 descr = "Pluggable code formatting platform that unifies your formatters."
 
+[drmvnc]
+uri = "github.com/meop/drmvnc"
+descr = "VNC server for the physical screen, below any desktop session."
+
 [dua]
 uri = "github.com/Byron/dua-cli"
 descr = "Disk usage viewer with an interactive mode for deleting."

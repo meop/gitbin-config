@@ -17,6 +17,9 @@ ghpm targets five platforms:
 
 - A project is listed in `repo.toml` when its latest GitHub release ships
   prebuilt assets for all five target platforms.
+- A project built for one operating system by design is judged on that
+  system's targets alone, and is not an exception: drmvnc reads Linux's
+  DRM/KMS output, so Linux x64 and Linux ARM64 are all of its platforms.
 - A project with a platform gap waits in
   [release-tracking.md](release-tracking.md#pending-registry-entries) until a
   release closes the gap.

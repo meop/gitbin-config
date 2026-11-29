@@ -21,7 +21,7 @@ This repository is the package registry consumed by [ghpm](https://github.com/me
 
 ## What belongs here
 
-Tools whose latest GitHub release ships prebuilt assets for every platform ghpm targets: Windows x64, Windows ARM64, Linux x64, Linux ARM64, and macOS ARM64. A tool missing any of these waits as a pending entry in `release-tracking.md` until a release closes the gap. Exceptions and drop rules are in the release policy. A tool that is really installed some other way — an AUR helper, a winget-only app — does not belong in the registry just because it has a GitHub repo.
+Tools whose latest GitHub release ships prebuilt assets for every platform ghpm targets: Windows x64, Windows ARM64, Linux x64, Linux ARM64, and macOS ARM64. A tool missing any of these waits as a pending entry in `release-tracking.md` until a release closes the gap. A tool built for one operating system by design, like drmvnc on Linux, is judged on that system's targets alone. Exceptions and drop rules are in the release policy. A tool that is really installed some other way — an AUR helper, a winget-only app — does not belong in the registry just because it has a GitHub repo.
 
 ## Validation
 

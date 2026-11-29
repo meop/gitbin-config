@@ -14,6 +14,8 @@ was last checked; each row's Release column names that release and its date. The
 - **plain**: an unlabeled build shipped alongside a labeled one, for example a
   default glibc build next to a musl build.
 - **missing**: no asset for that platform.
+- **n/a**: the project is built for another operating system by design (see
+  [release-policy.md](release-policy.md#registry-inclusion)).
 - **Uploaded by**: the account that uploaded the release assets. Anything other
   than GitHub Actions usually means the release was built or uploaded outside
   GitHub Actions (see [release-policy.md](release-policy.md#release-process-preference)).
@@ -46,6 +48,7 @@ was last checked; each row's Release column names that release and its date. The
 | direnv | registry | v2.37.1 (2025-07-20) | yes | yes | yes | yes | yes | GitHub Actions |
 | dive | registry | v0.13.1 (2025-03-29) | yes | yes | yes | yes | yes | wagoodman |
 | dprint | registry | 0.60.1 (2026-10-03) | MSVC | MSVC | GNU, musl, plain | GNU, musl, plain | yes | GitHub Actions |
+| drmvnc | registry | first release pending | n/a | n/a | GNU | GNU | n/a | GitHub Actions |
 | dua | registry | v2.45.1 (2026-09-30) | MSVC | MSVC | musl | musl | yes | GitHub Actions |
 | duf | registry | v0.9.1 (2025-09-08) | yes | yes | yes | yes | yes | muesli |
 | dust | registry | v1.2.7 (2026-11-01) | GNU, MSVC | gnullvm, MSVC | GNU, musl | GNU, musl | yes | GitHub Actions |
