@@ -1,6 +1,6 @@
-# ghpm-config
+# gitbin-config
 
-Package repo registry for [ghpm](https://github.com/meop/ghpm).
+Package repo registry for [gitbin](https://github.com/meop/gitbin).
 
 ## registry.toml
 
@@ -14,10 +14,10 @@ aliases = ["ripgrep"]
 ```
 
 - `source` — the host and project path, no scheme: `github.com/owner/repo`, or `gitlab.com/group/subgroup/project`.
-- `descr` — one sentence saying what the tool is. Shown by `ghpm find` and `ghpm info`, and searched by `ghpm find`.
-- `aliases` — optional. Other names the tool is commonly called. `ghpm add ripgrep` installs `rg`, and `remove`, `sync` and `info` accept the alias the same way; the package is always installed under its key.
+- `descr` — one sentence saying what the tool is. Shown by `gitbin find` and `gitbin info`, and searched by `gitbin find`.
+- `aliases` — optional. Other names the tool is commonly called. `gitbin add ripgrep` installs `rg`, and `remove`, `sync` and `info` accept the alias the same way; the package is always installed under its key.
 
-ghpm downloads every `.toml` file at this repository's root and caches it locally under `~/.ghpm/registry/github.com/meop/ghpm-config/`. The cache is refreshed by `ghpm refresh`.
+gitbin downloads every `.toml` file at this repository's root and caches it locally under `~/.gitbin/registry/github.com/meop/gitbin-config/`. The cache is refreshed by `gitbin refresh`.
 
 ## Adding repos
 

@@ -1,13 +1,13 @@
 # Release policy
 
-Rules for which projects ghpm-config lists and how release coverage is judged
+Rules for which projects gitbin-config lists and how release coverage is judged
 and improved. [release-matrix.md](release-matrix.md) records each project's
 current release variants; [release-tracking.md](release-tracking.md) tracks
 ongoing work.
 
 ## Target platforms
 
-ghpm targets five platforms:
+gitbin targets five platforms:
 
 - Windows x64 and Windows ARM64
 - Linux x64 and Linux ARM64
@@ -62,9 +62,9 @@ release.
 Do not infer an ABI from a filename. Use the release workflow, the target
 triple, or an inspected binary.
 
-How ghpm itself orders these variants when a release offers several (MSVC
-before GNU on Windows, GNU before musl on Linux) is explained in ghpm's
-[docs/asset-variants.md](https://github.com/meop/ghpm/blob/main/docs/asset-variants.md).
+How gitbin itself orders these variants when a release offers several (MSVC
+before GNU on Windows, GNU before musl on Linux) is explained in gitbin's
+[docs/asset-variants.md](https://github.com/meop/gitbin/blob/main/docs/asset-variants.md).
 
 ### Windows ABI parity
 
