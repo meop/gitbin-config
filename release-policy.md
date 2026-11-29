@@ -15,7 +15,7 @@ ghpm targets five platforms:
 
 ## Registry inclusion
 
-- A project is listed in `repo.toml` when its latest GitHub release ships
+- A project is listed in `registry.toml` when its latest GitHub release ships
   prebuilt assets for all five target platforms.
 - A project built for one operating system by design is judged on that
   system's targets alone, and is not an exception: drmvnc reads Linux's
@@ -24,13 +24,13 @@ ghpm targets five platforms:
   [release-tracking.md](release-tracking.md#pending-registry-entries) until a
   release closes the gap.
 - ABI, libc, linkage, and packaging gaps do not keep a project out of
-  `repo.toml`.
-- Exceptions kept in `repo.toml` despite a gap, because they are in daily use:
+  `registry.toml`.
+- Exceptions kept in `registry.toml` despite a gap, because they are in daily use:
   Starship and zellij.
 
 ## Projects to drop
 
-Drop a project from `repo.toml` and the tracking documents, and delete its fork
+Drop a project from `registry.toml` and the tracking documents, and delete its fork
 and clone, when:
 
 - its maintainers decline a target platform (for example shfmt, which ships

@@ -1,293 +1,297 @@
-[actionlint]
-uri = "github.com/rhysd/actionlint"
+[pkg.actionlint]
+source = "github.com/rhysd/actionlint"
 descr = "Static checker for GitHub Actions workflow files."
 
-[age]
-uri = "github.com/FiloSottile/age"
+[pkg.age]
+source = "github.com/FiloSottile/age"
 descr = "Simple, modern file encryption tool with small explicit keys."
 
-[ast-grep]
-uri = "github.com/ast-grep/ast-grep"
+[pkg.ast-grep]
+source = "github.com/ast-grep/ast-grep"
 descr = "Structural code search, lint, and rewrite by syntax tree pattern."
 
-[bat]
-uri = "github.com/sharkdp/bat"
+[pkg.bat]
+source = "github.com/sharkdp/bat"
 descr = "A cat clone with syntax highlighting and git integration."
 
-[biome]
-uri = "github.com/biomejs/biome"
+[pkg.biome]
+source = "github.com/biomejs/biome"
 descr = "Formatter and linter for web projects, replacing Prettier and ESLint."
 
-[btm]
-uri = "github.com/ClementTsang/bottom"
+[pkg.btm]
+source = "github.com/ClementTsang/bottom"
 descr = "Cross-platform graphical process and system monitor."
 aliases = ["bottom"]
 
-[bun]
-uri = "github.com/oven-sh/bun"
+[pkg.bun]
+source = "github.com/oven-sh/bun"
 descr = "JavaScript runtime, bundler, test runner, and package manager in one."
 
-[caddy]
-uri = "github.com/caddyserver/caddy"
+[pkg.caddy]
+source = "github.com/caddyserver/caddy"
 descr = "HTTP server with automatic HTTPS certificate management."
 
-[chezmoi]
-uri = "github.com/twpayne/chezmoi"
+[pkg.chezmoi]
+source = "github.com/twpayne/chezmoi"
 descr = "Dotfile manager for multiple diverse machines."
 
-[claude]
-uri = "github.com/anthropics/claude-code"
+[pkg.claude]
+source = "github.com/anthropics/claude-code"
 descr = "Anthropic's agentic coding tool that lives in your terminal."
 aliases = ["claude-code"]
 
-[codegraph]
-uri = "github.com/colbymchenry/codegraph"
+[pkg.codegraph]
+source = "github.com/colbymchenry/codegraph"
 descr = "Pre-indexed, locally hosted code knowledge graph for coding agents."
 
-[codex]
-uri = "github.com/openai/codex"
+[pkg.codex]
+source = "github.com/openai/codex"
 descr = "OpenAI's lightweight coding agent that runs in your terminal."
 
-[croc]
-uri = "github.com/schollz/croc"
+[pkg.croc]
+source = "github.com/schollz/croc"
 descr = "Send files between computers over an end-to-end encrypted relay."
 
-[curlie]
-uri = "github.com/rs/curlie"
+[pkg.curlie]
+source = "github.com/rs/curlie"
 descr = "Curl frontend with HTTPie-style request syntax and formatted output."
 
-[delish]
-uri = "github.com/meop/delish"
+[pkg.delish]
+source = "github.com/meop/delish"
 descr = "Runs commands and shells in the logged-in desktop session, over ssh too."
 
-[deno]
-uri = "github.com/denoland/deno"
+[pkg.deno]
+source = "github.com/denoland/deno"
 descr = "A modern runtime for JavaScript and TypeScript."
 
-[difftastic]
-uri = "github.com/Wilfred/difftastic"
+[pkg.difftastic]
+source = "github.com/Wilfred/difftastic"
 descr = "Structural diff that compares syntax trees rather than lines."
 aliases = ["difft"]
 
-[direnv]
-uri = "github.com/direnv/direnv"
+[pkg.direnv]
+source = "github.com/direnv/direnv"
 descr = "Loads and unloads environment variables per directory."
 
-[dive]
-uri = "github.com/wagoodman/dive"
+[pkg.dive]
+source = "github.com/wagoodman/dive"
 descr = "Explore the contents of each layer in a container image."
 
-[dprint]
-uri = "github.com/dprint/dprint"
+[pkg.dprint]
+source = "github.com/dprint/dprint"
 descr = "Pluggable code formatting platform that unifies your formatters."
 
-[drmvnc]
-uri = "github.com/meop/drmvnc"
+[pkg.drmvnc]
+source = "github.com/meop/drmvnc"
 descr = "VNC server for the physical screen, below any desktop session."
 
-[dua]
-uri = "github.com/Byron/dua-cli"
+[pkg.dua]
+source = "github.com/Byron/dua-cli"
 descr = "Disk usage viewer with an interactive mode for deleting."
 aliases = ["dua-cli"]
 
-[duf]
-uri = "github.com/muesli/duf"
+[pkg.duf]
+source = "github.com/muesli/duf"
 descr = "A friendlier df, showing disk usage and free space as tables."
 
-[dust]
-uri = "github.com/bootandy/dust"
+[pkg.dust]
+source = "github.com/bootandy/dust"
 descr = "A more intuitive du, showing which directories take the space."
 aliases = ["du-dust"]
 
-[fastfetch]
-uri = "github.com/fastfetch-cli/fastfetch"
+[pkg.fastfetch]
+source = "github.com/fastfetch-cli/fastfetch"
 descr = "Fast, feature-rich system information tool in the neofetch style."
 
-[fd]
-uri = "github.com/sharkdp/fd"
+[pkg.fd]
+source = "github.com/sharkdp/fd"
 descr = "A simple, fast, and user-friendly alternative to find."
 aliases = ["fd-find"]
 
-[fzf]
-uri = "github.com/junegunn/fzf"
+[pkg.fzf]
+source = "github.com/junegunn/fzf"
 descr = "Command-line fuzzy finder."
 
-[gdu]
-uri = "github.com/dundee/gdu"
+[pkg.gdu]
+source = "github.com/dundee/gdu"
 descr = "Fast disk usage analyzer with a console interface."
 
-[git-lfs]
-uri = "github.com/git-lfs/git-lfs"
+[pkg.git-lfs]
+source = "github.com/git-lfs/git-lfs"
 descr = "Git extension for versioning large files."
 
-[golangci-lint]
-uri = "github.com/golangci/golangci-lint"
+[pkg.glab]
+source = "gitlab.com/gitlab-org/cli"
+descr = "GitLab command-line client."
+
+[pkg.golangci-lint]
+source = "github.com/golangci/golangci-lint"
 descr = "Fast parallel runner for dozens of Go linters."
 
-[goreleaser]
-uri = "github.com/goreleaser/goreleaser"
+[pkg.goreleaser]
+source = "github.com/goreleaser/goreleaser"
 descr = "Builds, packages, and publishes releases for Go projects."
 
-[goup]
-uri = "github.com/meop/goup"
+[pkg.goup]
+source = "github.com/meop/goup"
 descr = "Go toolchain installer, keeping one go on the channel you pick, like rustup."
 
-[grpcurl]
-uri = "github.com/fullstorydev/grpcurl"
+[pkg.grpcurl]
+source = "github.com/fullstorydev/grpcurl"
 descr = "Like curl, but for interacting with gRPC servers."
 
-[hyperfine]
-uri = "github.com/sharkdp/hyperfine"
+[pkg.hyperfine]
+source = "github.com/sharkdp/hyperfine"
 descr = "Command-line benchmarking tool with statistical analysis."
 
-[jq]
-uri = "github.com/jqlang/jq"
+[pkg.jq]
+source = "github.com/jqlang/jq"
 descr = "Command-line JSON processor."
 
-[just]
-uri = "github.com/casey/just"
+[pkg.just]
+source = "github.com/casey/just"
 descr = "Command runner using a Make-like justfile."
 
-[k9s]
-uri = "github.com/derailed/k9s"
+[pkg.k9s]
+source = "github.com/derailed/k9s"
 descr = "Terminal UI for managing and observing Kubernetes clusters."
 
-[lazydocker]
-uri = "github.com/jesseduffield/lazydocker"
+[pkg.lazydocker]
+source = "github.com/jesseduffield/lazydocker"
 descr = "Terminal UI for docker and docker-compose."
 
-[lazygit]
-uri = "github.com/jesseduffield/lazygit"
+[pkg.lazygit]
+source = "github.com/jesseduffield/lazygit"
 descr = "Terminal UI for git commands."
 
-["llama.cpp"]
-uri = "github.com/ggml-org/llama.cpp"
+[pkg."llama.cpp"]
+source = "github.com/ggml-org/llama.cpp"
 descr = "LLM inference in C/C++."
 aliases = ["llama-cpp"]
 
-[mise]
-uri = "github.com/jdx/mise"
+[pkg.mise]
+source = "github.com/jdx/mise"
 descr = "Dev tool version manager, env var loader, and task runner."
 
-[nerd-fonts]
-uri = "github.com/ryanoasis/nerd-fonts"
+[pkg.nerd-fonts]
+source = "github.com/ryanoasis/nerd-fonts"
 descr = "Popular fonts patched with icon glyph collections."
 
-[nu]
-uri = "github.com/nushell/nushell"
+[pkg.nu]
+source = "github.com/nushell/nushell"
 descr = "A shell whose pipelines carry structured data instead of text."
 aliases = ["nushell"]
 
-[nvim]
-uri = "github.com/neovim/neovim"
+[pkg.nvim]
+source = "github.com/neovim/neovim"
 descr = "Vim fork focused on extensibility and usability."
 aliases = ["neovim"]
 
-[opencode]
-uri = "github.com/anomalyco/opencode"
+[pkg.opencode]
+source = "github.com/anomalyco/opencode"
 descr = "Open source coding agent for the terminal."
 
-[ouch]
-uri = "github.com/ouch-org/ouch"
+[pkg.ouch]
+source = "github.com/ouch-org/ouch"
 descr = "Compress and decompress archives without remembering flags."
 
-[pnpm]
-uri = "github.com/pnpm/pnpm"
+[pkg.pnpm]
+source = "github.com/pnpm/pnpm"
 descr = "Fast, disk space efficient Node package manager."
 
-[psnwdl]
-uri = "github.com/meop/PSNWDL"
+[pkg.psnwdl]
+source = "github.com/meop/PSNWDL"
 descr = "PlayStation Network downloader for updates and firmware."
 
-[pwsh]
-uri = "github.com/PowerShell/PowerShell"
+[pkg.pwsh]
+source = "github.com/PowerShell/PowerShell"
 descr = "PowerShell, cross-platform."
 aliases = ["powershell"]
 
-[qsv]
-uri = "github.com/dathere/qsv"
+[pkg.qsv]
+source = "github.com/dathere/qsv"
 descr = "Fast CSV data-wrangling toolkit."
 
-[rclone]
-uri = "github.com/rclone/rclone"
+[pkg.rclone]
+source = "github.com/rclone/rclone"
 descr = "Rsync for cloud storage, across dozens of providers."
 
-[rg]
-uri = "github.com/BurntSushi/ripgrep"
+[pkg.rg]
+source = "github.com/BurntSushi/ripgrep"
 descr = "Recursively search directories with regex, respecting gitignore."
 aliases = ["ripgrep"]
 
-[ruff]
-uri = "github.com/astral-sh/ruff"
+[pkg.ruff]
+source = "github.com/astral-sh/ruff"
 descr = "An extremely fast Python linter and code formatter."
 
-[rv]
-uri = "github.com/spinel-coop/rv"
+[pkg.rv]
+source = "github.com/spinel-coop/rv"
 descr = "Extremely fast Ruby version and gem manager."
 
-[scc]
-uri = "github.com/boyter/scc"
+[pkg.scc]
+source = "github.com/boyter/scc"
 descr = "Very fast code counter with complexity and COCOMO estimates."
 
-[sops]
-uri = "github.com/getsops/sops"
+[pkg.sops]
+source = "github.com/getsops/sops"
 descr = "Encrypt values inside YAML, JSON, and other config files."
 
-[starship]
-uri = "github.com/starship/starship"
+[pkg.starship]
+source = "github.com/starship/starship"
 descr = "Minimal, fast, customizable prompt for any shell."
 
-[stern]
-uri = "github.com/stern/stern"
+[pkg.stern]
+source = "github.com/stern/stern"
 descr = "Tail logs across multiple Kubernetes pods and containers."
 
-[taplo]
-uri = "github.com/tamasfe/taplo"
+[pkg.taplo]
+source = "github.com/tamasfe/taplo"
 descr = "TOML formatter, linter, and language server."
 
-[task]
-uri = "github.com/go-task/task"
+[pkg.task]
+source = "github.com/go-task/task"
 descr = "Cross-platform build tool inspired by Make."
 aliases = ["go-task"]
 
-[tealdeer]
-uri = "github.com/dbrgn/tealdeer"
+[pkg.tealdeer]
+source = "github.com/dbrgn/tealdeer"
 descr = "A very fast implementation of tldr community man pages."
 
-[tree-sitter]
-uri = "github.com/tree-sitter/tree-sitter"
+[pkg.tree-sitter]
+source = "github.com/tree-sitter/tree-sitter"
 descr = "Incremental parsing system for programming tools."
 aliases = ["tree-sitter-cli"]
 
-[typos]
-uri = "github.com/crate-ci/typos"
+[pkg.typos]
+source = "github.com/crate-ci/typos"
 descr = "Source code spell checker."
 
-[uv]
-uri = "github.com/astral-sh/uv"
+[pkg.uv]
+source = "github.com/astral-sh/uv"
 descr = "An extremely fast Python package and project manager."
 
-[watchexec]
-uri = "github.com/watchexec/watchexec"
+[pkg.watchexec]
+source = "github.com/watchexec/watchexec"
 descr = "Run commands in response to file modifications."
 
-[yazi]
-uri = "github.com/sxyazi/yazi"
+[pkg.yazi]
+source = "github.com/sxyazi/yazi"
 descr = "Blazing fast terminal file manager built on async I/O."
 
-[yq]
-uri = "github.com/mikefarah/yq"
+[pkg.yq]
+source = "github.com/mikefarah/yq"
 descr = "Portable command-line YAML, JSON, XML, CSV, and TOML processor."
 
-[zellij]
-uri = "github.com/zellij-org/zellij"
+[pkg.zellij]
+source = "github.com/zellij-org/zellij"
 descr = "Terminal workspace and multiplexer with batteries included."
 
-[zcode]
-uri = "github.com/meop/ZCode"
+[pkg.zcode]
+source = "github.com/meop/ZCode"
 descr = "Z.ai's ZCode coding agent CLI, built as a single executable."
 aliases = ["zcode-cli"]
 
-[zoxide]
-uri = "github.com/ajeetdsouza/zoxide"
+[pkg.zoxide]
+source = "github.com/ajeetdsouza/zoxide"
 descr = "A smarter cd that learns the directories you use."

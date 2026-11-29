@@ -1,6 +1,6 @@
 # Release matrix
 
-Release variants of every project in `repo.toml` and every pending entry in
+Release variants of every project in `registry.toml` and every pending entry in
 [release-tracking.md](release-tracking.md#pending-registry-entries), from each project's latest GitHub release when it
 was last checked; each row's Release column names that release and its date. The rules for judging these are in
 [release-policy.md](release-policy.md).
