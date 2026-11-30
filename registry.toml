@@ -8,6 +8,7 @@ descr = "Simple, modern file encryption tool with small explicit keys."
 
 [pkg.ast-grep]
 source = "github.com/ast-grep/ast-grep"
+tag = "{version}"
 descr = "Structural code search, lint, and rewrite by syntax tree pattern."
 
 [pkg.bat]
@@ -16,15 +17,18 @@ descr = "A cat clone with syntax highlighting and git integration."
 
 [pkg.biome]
 source = "github.com/biomejs/biome"
+tag = "@biomejs/biome@{version}"
 descr = "Formatter and linter for web projects, replacing Prettier and ESLint."
 
 [pkg.btm]
 source = "github.com/ClementTsang/bottom"
+tag = "{version}"
 descr = "Cross-platform graphical process and system monitor."
 aliases = ["bottom"]
 
 [pkg.bun]
 source = "github.com/oven-sh/bun"
+tag = "bun-v{version}"
 descr = "JavaScript runtime, bundler, test runner, and package manager in one."
 
 [pkg.caddy]
@@ -46,6 +50,7 @@ descr = "Pre-indexed, locally hosted code knowledge graph for coding agents."
 
 [pkg.codex]
 source = "github.com/openai/codex"
+tag = "rust-v{version}"
 descr = "OpenAI's lightweight coding agent that runs in your terminal."
 
 [pkg.croc]
@@ -66,6 +71,7 @@ descr = "A modern runtime for JavaScript and TypeScript."
 
 [pkg.difftastic]
 source = "github.com/Wilfred/difftastic"
+tag = "{version}"
 descr = "Structural diff that compares syntax trees rather than lines."
 aliases = ["difft"]
 
@@ -79,6 +85,7 @@ descr = "Explore the contents of each layer in a container image."
 
 [pkg.dprint]
 source = "github.com/dprint/dprint"
+tag = "{version}"
 descr = "Pluggable code formatting platform that unifies your formatters."
 
 [pkg.drmvnc]
@@ -101,6 +108,7 @@ aliases = ["du-dust"]
 
 [pkg.fastfetch]
 source = "github.com/fastfetch-cli/fastfetch"
+tag = "{version}"
 descr = "Fast, feature-rich system information tool in the neofetch style."
 
 [pkg.fd]
@@ -146,10 +154,12 @@ descr = "Command-line benchmarking tool with statistical analysis."
 
 [pkg.jq]
 source = "github.com/jqlang/jq"
+tag = "jq-{version}"
 descr = "Command-line JSON processor."
 
 [pkg.just]
 source = "github.com/casey/just"
+tag = "{version}"
 descr = "Command runner using a Make-like justfile."
 
 [pkg.k9s]
@@ -166,6 +176,7 @@ descr = "Terminal UI for git commands."
 
 [pkg."llama.cpp"]
 source = "github.com/ggml-org/llama.cpp"
+pointer = "nightly-tag.txt"
 descr = "LLM inference in C/C++."
 aliases = ["llama-cpp"]
 
@@ -179,6 +190,7 @@ descr = "Popular fonts patched with icon glyph collections."
 
 [pkg.nu]
 source = "github.com/nushell/nushell"
+tag = "{version}"
 descr = "A shell whose pipelines carry structured data instead of text."
 aliases = ["nushell"]
 
@@ -193,6 +205,7 @@ descr = "Open source coding agent for the terminal."
 
 [pkg.ouch]
 source = "github.com/ouch-org/ouch"
+tag = "{version}"
 descr = "Compress and decompress archives without remembering flags."
 
 [pkg.pnpm]
@@ -210,6 +223,7 @@ aliases = ["powershell"]
 
 [pkg.qsv]
 source = "github.com/dathere/qsv"
+tag = "{version}"
 descr = "Fast CSV data-wrangling toolkit."
 
 [pkg.rclone]
@@ -218,11 +232,13 @@ descr = "Rsync for cloud storage, across dozens of providers."
 
 [pkg.rg]
 source = "github.com/BurntSushi/ripgrep"
+tag = "{version}"
 descr = "Recursively search directories with regex, respecting gitignore."
 aliases = ["ripgrep"]
 
 [pkg.ruff]
 source = "github.com/astral-sh/ruff"
+tag = "{version}"
 descr = "An extremely fast Python linter and code formatter."
 
 [pkg.rv]
@@ -247,6 +263,7 @@ descr = "Tail logs across multiple Kubernetes pods and containers."
 
 [pkg.taplo]
 source = "github.com/tamasfe/taplo"
+tag = "{version}"
 descr = "TOML formatter, linter, and language server."
 
 [pkg.task]
@@ -269,6 +286,7 @@ descr = "Source code spell checker."
 
 [pkg.uv]
 source = "github.com/astral-sh/uv"
+tag = "{version}"
 descr = "An extremely fast Python package and project manager."
 
 [pkg.watchexec]
@@ -289,6 +307,7 @@ descr = "Terminal workspace and multiplexer with batteries included."
 
 [pkg.zcode]
 source = "github.com/meop/ZCode"
+tag = "zcode-cli-v{version}"
 descr = "Z.ai's ZCode coding agent CLI, built as a single executable."
 aliases = ["zcode-cli"]
 
