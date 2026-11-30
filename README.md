@@ -20,7 +20,7 @@ descr = "JavaScript runtime, bundler, test runner, and package manager in one."
 
 - `source` — the host and project path, no scheme: `github.com/owner/repo`, or `gitlab.com/group/subgroup/project`.
 - `descr` — one sentence saying what the tool is. Shown by `gitbin find` and `gitbin info`, and searched by `gitbin find`.
-- `tag` — optional. The release tag template: `{version}` stands for the version, the rest is literal. Default `v{version}`. Set it only when the project tags differently: `tag = "{version}"`, `tag = "bun-v{version}"`, `tag = "jq-{version}"`. Tags that don't fit the template (nightlies, other products in the same repo) are ignored.
+- `tag` — optional. The release tag template: `{version}` stands for the version, the rest is literal. Without it gitbin takes `v{version}`, then plain `{version}`. Set it only when the project tags some other way: `tag = "bun-v{version}"`, `tag = "jq-{version}"`. Tags that don't fit the template (nightlies, other products in the same repo) are ignored.
 - `pointer` — optional. The name of a release asset that holds another tag instead of a binary; gitbin installs that tag's assets. llama.cpp's `v1.1.0` release carries only `nightly-tag.txt`, naming the `b<build>` release with the binaries.
 - `aliases` — optional. Other names the tool is commonly called. `gitbin add ripgrep` installs `rg`, and `remove`, `sync` and `info` accept the alias the same way; the package is always installed under its key.
 
