@@ -1,7 +1,6 @@
 # Release matrix
 
-Release variants of every project in `registry.toml` and every pending entry in
-[release-tracking.md](release-tracking.md#pending-registry-entries), from each project's latest GitHub release when it
+Release variants of every project in `registry.toml` and every project waiting to join it (`pending`), from each project's latest GitHub release when it
 was last checked; each row's Release column names that release and its date. The rules for judging these are in
 [release-policy.md](release-policy.md).
 
@@ -28,7 +27,7 @@ was last checked; each row's Release column names that release and its date. The
 | actionlint | registry | v1.7.12 (2026-03-30) | yes | yes | yes | yes | yes | GitHub Actions |
 | age | registry | v1.3.2 (2026-08-29) | yes | yes | yes | yes | yes | GitHub Actions |
 | ast-grep | registry | 0.45.3 (2026-08-31) | MSVC | MSVC | GNU | GNU | yes | GitHub Actions |
-| atuin | pending | v18.24.5 (2026-11-04) | MSVC | **missing** | GNU, musl | GNU, musl | yes | GitHub Actions |
+| atuin | registry | v18.26.0 (2026-12-03) | MSVC | MSVC | GNU, musl | GNU, musl | yes | GitHub Actions |
 | bat | registry | v0.26.1 (2025-12-02) | MSVC | MSVC | GNU, musl | GNU, musl | yes | GitHub Actions |
 | biome | registry | @biomejs/biome@2.5.15 (2026-09-30) | yes | yes | musl, plain | musl, plain | yes | GitHub Actions |
 | btm | registry | 0.15.0 (2026-11-01) | GNU, MSVC | gnullvm, MSVC | GNU, musl | GNU, musl, plain | yes | GitHub Actions |
@@ -57,7 +56,7 @@ was last checked; each row's Release column names that release and its date. The
 | fzf | registry | v0.74.4 (2026-09-12) | yes | yes | yes | yes | yes | junegunn |
 | gdu | registry | v5.38.0 (2026-10-05) | yes | yes | yes | yes | yes | GitHub Actions |
 | git-lfs | registry | v3.8.0 (2026-08-28) | yes | yes | yes | yes | yes | chrisd8088 |
-| glow | pending | v3.0.0 (2026-08-11) | yes | **missing** | yes | yes | yes | GitHub Actions |
+| glow | registry | v3.1.0 (2026-12-01) | yes | yes | yes | yes | yes | GitHub Actions |
 | golangci-lint | registry | v2.14.0 (2026-09-24) | yes | yes | yes | yes | yes | GitHub Actions |
 | goreleaser | registry | v2.18.2 (2026-09-17) | yes | yes | yes | yes | yes | GitHub Actions |
 | grpcurl | registry | v1.9.4 (2026-08-31) | yes | yes | yes | yes | yes | GitHub Actions |

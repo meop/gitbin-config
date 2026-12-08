@@ -2,8 +2,8 @@
 
 Rules for which projects gitbin-config lists and how release coverage is judged
 and improved. [release-matrix.md](release-matrix.md) records each project's
-current release variants; [release-tracking.md](release-tracking.md) tracks
-ongoing work.
+current release variants, and marks the projects still waiting to join as
+`pending`.
 
 ## Target platforms
 
@@ -20,9 +20,8 @@ gitbin targets five platforms:
 - A project built for one operating system by design is judged on that
   system's targets alone, and is not an exception: drmvnc reads Linux's
   DRM/KMS output, so Linux x64 and Linux ARM64 are all of its platforms.
-- A project with a platform gap waits in
-  [release-tracking.md](release-tracking.md#pending-registry-entries) until a
-  release closes the gap.
+- A project with a platform gap waits as a `pending` row in
+  [release-matrix.md](release-matrix.md) until a release closes the gap.
 - ABI, libc, linkage, and packaging gaps do not keep a project out of
   `registry.toml`.
 - Exceptions kept in `registry.toml` despite a gap, because they are in daily use:

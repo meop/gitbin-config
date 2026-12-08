@@ -14,14 +14,14 @@ This repository is the package registry consumed by [gitbin](https://github.com/
 - Preserve alphabetical ordering when adding or renaming entries.
 - Release documents: `release-policy.md` has the rules for what belongs in the
   registry and how release variants are judged. `release-matrix.md` records
-  each project's current release variants, and
-  `release-tracking.md` tracks ongoing work, open submissions, pending registry
-  entries, and fork branches. Keep `registry.toml` limited to registry data.
+  each project's current release variants, with projects still waiting to join
+  marked `pending`. The upstream work that closes release gaps is tracked
+  outside this repo. Keep `registry.toml` limited to registry data.
 - Avoid unrelated registry cleanup in a focused package change.
 
 ## What belongs here
 
-Tools whose latest release ships prebuilt assets for every platform gitbin targets: Windows x64, Windows ARM64, Linux x64, Linux ARM64, and macOS ARM64. A tool missing any of these waits as a pending entry in `release-tracking.md` until a release closes the gap. A tool built for one operating system by design, like drmvnc on Linux, is judged on that system's targets alone. Exceptions and drop rules are in the release policy. A tool that is really installed some other way — an AUR helper, a winget-only app — does not belong in the registry just because it has a repository.
+Tools whose latest release ships prebuilt assets for every platform gitbin targets: Windows x64, Windows ARM64, Linux x64, Linux ARM64, and macOS ARM64. A tool missing any of these waits as a `pending` row in `release-matrix.md` until a release closes the gap. A tool built for one operating system by design, like drmvnc on Linux, is judged on that system's targets alone. Exceptions and drop rules are in the release policy. A tool that is really installed some other way — an AUR helper, a winget-only app — does not belong in the registry just because it has a repository.
 
 ## Validation
 

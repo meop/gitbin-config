@@ -10,6 +10,10 @@ descr = "Simple, modern file encryption tool with small explicit keys."
 source = "github.com/ast-grep/ast-grep"
 descr = "Structural code search, lint, and rewrite by syntax tree pattern."
 
+[pkg.atuin]
+source = "github.com/atuinsh/atuin"
+descr = "Shell history replacement with sync, search, and stats."
+
 [pkg.bat]
 source = "github.com/sharkdp/bat"
 descr = "A cat clone with syntax highlighting and git integration."
@@ -126,6 +130,10 @@ descr = "Git extension for versioning large files."
 [pkg.glab]
 source = "gitlab.com/gitlab-org/cli"
 descr = "GitLab command-line client."
+
+[pkg.glow]
+source = "github.com/charmbracelet/glow"
+descr = "Render markdown on the terminal with styling."
 
 [pkg.golangci-lint]
 source = "github.com/golangci/golangci-lint"

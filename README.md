@@ -28,7 +28,7 @@ gitbin downloads every `.toml` file at this repository's root and caches it loca
 
 ## Adding repos
 
-Open a PR editing `registry.toml`, keeping entries in alphabetical order. Registry entries are for tools whose releases ship prebuilt assets for Windows x64 and ARM64, Linux x64 and ARM64, and macOS ARM64 (see [release-matrix.md](release-matrix.md) and [release-tracking.md](release-tracking.md) for tools with gaps); a tool better installed by a system package manager belongs in that manager, not here.
+Open a PR editing `registry.toml`, keeping entries in alphabetical order. Registry entries are for tools whose releases ship prebuilt assets for Windows x64 and ARM64, Linux x64 and ARM64, and macOS ARM64 (see [release-matrix.md](release-matrix.md) for tools with gaps); a tool better installed by a system package manager belongs in that manager, not here.
 
 ## License
 
