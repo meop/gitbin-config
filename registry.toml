@@ -182,6 +182,10 @@ pointer = "nightly-tag.txt"
 descr = "LLM inference in C/C++."
 aliases = ["llama-cpp"]
 
+[pkg.lur]
+source = "github.com/meop/lur"
+descr = "Answers one-shot mDNS queries for a Windows host's .local name."
+
 [pkg.mise]
 source = "github.com/jdx/mise"
 descr = "Dev tool version manager, env var loader, and task runner."
