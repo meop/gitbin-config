@@ -63,7 +63,7 @@ was last checked; each row's Release column names that release and its date. The
 | gum | pending | v2.0.2 (2026-09-24) | yes | **missing** | yes | yes | yes | GitHub Actions |
 | hadolint | pending | v2.15.1 (2026-07-31) | yes | **missing** | yes | yes | yes | GitHub Actions |
 | helix | pending | 25.07.1 (2025-07-18) | yes | **missing** | yes | yes | yes | GitHub Actions |
-| herald | registry | v0.2.0 (2026-12-11) | yes | yes | musl | musl | yes | GitHub Actions |
+| herald | registry | v0.3.0 (2026-12-11) | yes | yes | musl | musl | yes | GitHub Actions |
 | hexyl | pending | v0.17.0 (2026-02-14) | MSVC | **missing** | GNU, musl | GNU | yes | GitHub Actions |
 | hyperfine | registry | v1.21.0 (2026-10-05) | MSVC | MSVC | GNU, musl | GNU, musl | yes | GitHub Actions |
 | jq | registry | jq-1.8.2 (2026-06-20) | yes | yes | yes | yes | yes | GitHub Actions |
