@@ -151,6 +151,10 @@ descr = "Go toolchain installer, keeping one go on the channel you pick, like ru
 source = "github.com/fullstorydev/grpcurl"
 descr = "Like curl, but for interacting with gRPC servers."
 
+[pkg.herald]
+source = "github.com/meop/herald"
+descr = "Answers .local names where mDNS falls short: responder, reflector, gateway."
+
 [pkg.hyperfine]
 source = "github.com/sharkdp/hyperfine"
 descr = "Command-line benchmarking tool with statistical analysis."
@@ -181,10 +185,6 @@ source = "github.com/ggml-org/llama.cpp"
 pointer = "nightly-tag.txt"
 descr = "LLM inference in C/C++."
 aliases = ["llama-cpp"]
-
-[pkg.lur]
-source = "github.com/meop/lur"
-descr = "Answers one-shot mDNS queries for a Windows host's .local name."
 
 [pkg.mise]
 source = "github.com/jdx/mise"

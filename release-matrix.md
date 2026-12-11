@@ -63,6 +63,7 @@ was last checked; each row's Release column names that release and its date. The
 | gum | pending | v2.0.2 (2026-09-24) | yes | **missing** | yes | yes | yes | GitHub Actions |
 | hadolint | pending | v2.15.1 (2026-07-31) | yes | **missing** | yes | yes | yes | GitHub Actions |
 | helix | pending | 25.07.1 (2025-07-18) | yes | **missing** | yes | yes | yes | GitHub Actions |
+| herald | registry | v0.2.0 (2026-12-11) | yes | yes | musl | musl | yes | GitHub Actions |
 | hexyl | pending | v0.17.0 (2026-02-14) | MSVC | **missing** | GNU, musl | GNU | yes | GitHub Actions |
 | hyperfine | registry | v1.21.0 (2026-10-05) | MSVC | MSVC | GNU, musl | GNU, musl | yes | GitHub Actions |
 | jq | registry | jq-1.8.2 (2026-06-20) | yes | yes | yes | yes | yes | GitHub Actions |
@@ -72,7 +73,6 @@ was last checked; each row's Release column names that release and its date. The
 | lazygit | registry | v0.65.1 (2026-09-13) | yes | yes | yes | yes | yes | stefanhaller |
 | llama.cpp | registry | b11382 (2026-10-04) | yes | yes | yes | yes | yes | GitHub Actions |
 | lsd | pending | v1.2.0 (2025-10-12) | GNU, MSVC | **missing** | GNU, musl | GNU, musl | yes | GitHub Actions |
-| lur | registry | v0.1.0 (2026-12-09) | yes | yes | n/a | n/a | n/a | GitHub Actions |
 | mdbook | pending | v0.5.4 (2026-07-06) | MSVC | **missing** | GNU, musl | musl | yes | GitHub Actions |
 | mise | registry | v2026.11.2 (2026-11-05) | yes | yes | musl, plain | musl, plain | yes | mise-en-dev |
 | nerd-fonts | registry | v3.5.1 (2026-08-21) | n/a | n/a | n/a | n/a | n/a | — |
@@ -140,7 +140,6 @@ loader and are not portable static binaries.
 | Delta | macOS x64 was dropped on purpose ([#2074](https://github.com/dandavison/delta/pull/2074)). Release CI has been partly broken since 0.19.0 ([#2127](https://github.com/dandavison/delta/issues/2127)). |
 | Fastfetch | Windows builds use MSYS2 `CLANG64` and `CLANGARM64` with bundled DLLs, complete within that family. |
 | llama.cpp | Releases are numbered build tags (`b<n>`); Linux builds are named `ubuntu`. |
-| lur | Windows only by design: the mDNS responders of the other systems already answer legacy unicast queries. |
 | mdBook | `deploy.yml` builds and uploads assets in GitHub Actions when a release is created. |
 | nerd-fonts | Fonts; target platforms do not apply. |
 | PowerShell | Linux x64 ships glibc and dynamic musl; Linux ARM64 ships glibc only. Not a gap: musl here is an Alpine runtime package, not a static binary. |
